@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Infrastructure\\DreamOracle.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj",
+        "projectName": "DreamOracle.Domain",
+        "projectPath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj",
+        "packagesPath": "C:\\Users\\HUYBOON\\.nuget\\packages\\",
+        "outputPath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\HUYBOON\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[11.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Infrastructure\\DreamOracle.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Infrastructure\\DreamOracle.Infrastructure.csproj",
+        "projectName": "DreamOracle.Infrastructure",
+        "projectPath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Infrastructure\\DreamOracle.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\HUYBOON\\.nuget\\packages\\",
+        "outputPath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\HUYBOON\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj": {
+                "projectPath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

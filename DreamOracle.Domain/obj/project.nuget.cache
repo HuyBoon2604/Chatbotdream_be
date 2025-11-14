@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ma4+mVFUIso=",
+  "success": true,
+  "projectFilePath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HUYBOON\\.nuget\\packages\\mediatr\\12.2.0\\mediatr.12.2.0.nupkg.sha512",
+    "C:\\Users\\HUYBOON\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\HUYBOON\\.nuget\\packages\\mediatr.extensions.microsoft.dependencyinjection\\11.1.0\\mediatr.extensions.microsoft.dependencyinjection.11.1.0.nupkg.sha512",
+    "C:\\Users\\HUYBOON\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1608",
+      "level": "Warning",
+      "message": "Detected package version outside of dependency constraint: MediatR.Extensions.Microsoft.DependencyInjection 11.1.0 requires MediatR (>= 11.0.0 && < 12.0.0) but version MediatR 12.2.0 was resolved.",
+      "projectPath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\WORKING\\ChatbotDream\\ChatbotDreamBe\\DreamOracle.Domain\\DreamOracle.Domain.csproj",
+      "libraryId": "MediatR",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
